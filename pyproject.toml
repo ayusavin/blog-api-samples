@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "blog"
+version = "1.0.0"
+description = ""
+authors = ["Arseniy Savin <arseniy.savin@effective.band>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4"
+fastapi = "^0.116.1"
+alembic = "^1.16.5"
+sqlalchemy = "^2.0.43"
+uvicorn = "^0.35.0"
+pydantic = {extras = ["email"], version = "^2.11.9"}
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
